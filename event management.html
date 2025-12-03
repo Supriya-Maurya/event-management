@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Celebration Events - Professional Event Management</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            background: #f8f9fa;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        h1, h2, h3 { 
+            text-align: center; 
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            color: #e74c3c;
+            margin-top: 10px;
+        }
+        
+        h2 {
+            font-size: 1.8rem;
+            border-bottom: 2px solid #e74c3c;
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+        
+        nav { 
+            background: #34495e; 
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav a { 
+            margin: 0 15px; 
+            text-decoration: none; 
+            color: white; 
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        nav a:hover {
+            background: #e74c3c;
+        }
+        
+        section { 
+            padding: 20px 0;
+            margin-bottom: 15px;
+        }
+        
+        section:nth-child(even) {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin: 15px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        th { 
+            background: #34495e; 
+            color: white; 
+            padding: 10px;
+            text-align: left;
+        }
+        
+        td { 
+            padding: 10px; 
+            border-bottom: 1px solid #ddd;
+        }
+        
+        tr:nth-child(even) {
+            background: #f2f2f2;
+        }
+        
+        tr:hover {
+            background: #eaeaea;
+        }
+        
+        img { 
+            width: 150px; 
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        
+        img:hover {
+            transform: scale(1.05);
+        }
+        
+        ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            list-style-type: none;
+            padding: 0;
+        }
+        
+        ul li {
+            background: #34495e;
+            color: white;
+            margin: 5px;
+            padding: 8px 15px;
+            border-radius: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: transform 0.3s, background-color 0.3s;
+        }
+        
+        ul li:hover {
+            transform: translateY(-3px);
+            background: #e74c3c;
+        }
+        
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 15px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        form input, form textarea, form select { 
+            width: 100%; 
+            padding: 8px; 
+            margin-bottom: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: inherit;
+        }
+        
+        button { 
+            padding: 10px 15px; 
+            background: #e74c3c; 
+            color: white; 
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        
+        button:hover {
+            background: #c0392b;
+        }
+        
+        .testimonial {
+            background: #fff;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            font-style: italic;
+        }
+        
+        .testimonial::before {
+            content: '"';
+            font-size: 1.5rem;
+            color: #e74c3c;
+        }
+        
+        .testimonial::after {
+            content: '"';
+            font-size: 1.5rem;
+            color: #e74c3c;
+        }
+        
+        footer {
+            background: #34495e;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+            
+            ul li {
+                width: 100%;
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎉 Celebration Events</h1>
+        <h3>Creating Unforgettable Moments Since 2015</h3>
+        <hr>
+
+        <nav style="text-align:center;">
+            <a href="#about">About</a> |
+            <a href="#services">Services</a> |
+            <a href="#works">Works</a> |
+            <a href="#gallery">Gallery</a> |
+            <a href="#team">Team</a> |
+            <a href="#pricing">Pricing</a> |
+            <a href="#booking">Book Us</a> |
+            <a href="#testimonials">Testimonials</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+        <hr>
+
+        <section id="about">
+            <h2>📌 About Us</h2>
+            <p>Celebration Events is a premier event management company specializing in corporate events, weddings, birthday parties and social gatherings.</p>
+            <p>With over 8 years of experience, we bring creativity, precision, and excellence to every event we organize.</p>
+        </section>
+
+        <section id="services">
+            <h2>🛠 Our Services</h2>
+            <ul>
+                <li>Wedding Planning</li>
+                <li>Corporate Events</li>
+                <li>Birthday Parties</li>
+                <li>DJ & Music Setup</li>
+                <li>Photography & Videography</li>
+                <li>Catering Services</li>
+                <li>Decorations</li>
+                <li>Stage Setup</li>
+                <li>Theme Parties</li>
+                <li>Destination Events</li>
+                <li>Exhibition Management</li>
+                <li>Product Launches</li>
+            </ul>
+        </section>
+
+        <section id="works">
+            <h2>📸 Previous Works</h2>
+            <table>
+                <tr><th>Event</th><th>Image</th><th>Description</th></tr>
+                <tr>
+                    <td>Luxury Wedding</td>
+                    <td><img src="https://picsum.photos/seed/wedding/150/150.jpg" alt="Luxury Wedding"></td>
+                    <td>Elegant floral arrangements with premium lighting for a memorable wedding ceremony.</td>
+                </tr>
+                <tr>
+                    <td>Corporate Conference</td>
+                    <td><img src="https://picsum.photos/seed/conference/150/150.jpg" alt="Corporate Conference"></td>
+                    <td>Professional setup for 500+ attendees with state-of-the-art audio-visual equipment.</td>
+                </tr>
+                <tr>
+                    <td>Birthday Celebration</td>
+                    <td><img src="https://picsum.photos/seed/birthday/150/150.jpg" alt="Birthday Celebration"></td>
+                    <td>Fun-filled themed birthday party with custom decorations and entertainment.</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="gallery">
+            <h2>🖼 Photo Gallery</h2>
+            <table>
+                <tr>
+                    <td><img src="https://picsum.photos/seed/event1/150/150.jpg" alt="Event 1"></td>
+                    <td><img src="https://picsum.photos/seed/event2/150/150.jpg" alt="Event 2"></td>
+                    <td><img src="https://picsum.photos/seed/event3/150/150.jpg" alt="Event 3"></td>
+                </tr>
+                <tr>
+                    <td><img src="https://picsum.photos/seed/event4/150/150.jpg" alt="Event 4"></td>
+                    <td><img src="https://picsum.photos/seed/event5/150/150.jpg" alt="Event 5"></td>
+                    <td><img src="https://picsum.photos/seed/event6/150/150.jpg" alt="Event 6"></td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="team">
+            <h2>👥 Our Team</h2>
+            <table>
+                <tr><th>Name</th><th>Role</th><th>Experience</th></tr>
+                <tr><td><i>Supriya</i></td><td>Event Manager</td><td>7 years</td></tr>
+                <tr><td><i>Sarthak</i></td><td>Decorator</td><td>5 years</td></tr>
+                <tr><td><i>Priya</i></td><td>Photographer</td><td>6 years</td></tr>
+                <tr><td><i>Rohit</i></td><td>Catering Head</td><td>8 years</td></tr>
+            </table>
+        </section>
+
+        <section id="pricing">
+            <h2>💰 Pricing</h2>
+            <table>
+                <tr><th>Package</th><th>Price</th><th>Includes</th></tr>
+                <tr><td>Basic</td><td>₹9,999</td><td>Decoration + Photos</td></tr>
+                <tr><td>Standard</td><td>₹24,999</td><td>Decoration + Photos + DJ</td></tr>
+                <tr><td>Premium</td><td>₹39,999</td><td>Full Event Management</td></tr>
+                <tr><td>Platinum</td><td>₹69,999</td><td>Full Event Management + Destination</td></tr>
+            </table>
+        </section>
+
+        <section id="booking">
+            <h2>📝 Book Us</h2>
+            <form>
+                <label>Name:</label><br>
+                <input type="text" required><br><br>
+
+                <label>Event Type:</label><br>
+                <input type="text" required><br><br>
+
+                <label>Date:</label><br>
+                <input type="date" required><br><br>
+
+                <label>Package:</label><br>
+                <select required>
+                    <option>Basic</option>
+                    <option>Standard</option>
+                    <option>Premium</option>
+                    <option>Platinum</option>
+                </select><br><br>
+
+                <label>Phone:</label><br>
+                <input type="tel" required><br><br>
+
+                <label>Message:</label><br>
+                <textarea rows="4" required></textarea><br><br>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <section id="testimonials">
+            <h2>⭐ Testimonials</h2>
+            <div class="testimonial">"Amazing attention to detail! They made our wedding day absolutely perfect!" – Meera</div>
+            <div class="testimonial">"Professional team and excellent service. Highly recommended!" – Vikram</div>
+            <div class="testimonial">"They transformed our corporate event into something truly memorable!" – Anita</div>
+        </section>
+
+        <section id="contact">
+            <h2>📞 Contact Us</h2>
+            <p>Email: info@celebrationevents.com</p>
+            <p>Phone: +91 9876543210</p>
+            <p>Address: 123 Event Plaza, Andheri West, Mumbai, Maharashtra 400053</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2025 Celebration Events | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
